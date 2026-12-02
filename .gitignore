@@ -1,0 +1,28 @@
+# Unity generated files and local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local builds
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE caches and generated solution files
+/.vs/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+/*.user
+/*.userprefs
+/*.suo
+
+# Unity crash reports and OS metadata
+/sysinfo.txt
+.DS_Store
+Thumbs.db
+Desktop.ini
