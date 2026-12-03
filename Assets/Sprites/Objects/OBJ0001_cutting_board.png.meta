@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 87361571ed62fb8408ef3fe2017c52a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7820418951958462217
+    second: OBJ0001_cutting_board_0
+  - first:
+      213: 7375853639190514223
+    second: OBJ0001_cutting_board_1
+  - first:
+      213: 7399977109984036398
+    second: OBJ0001_cutting_board_2
+  - first:
+      213: 6752070273109917965
+    second: OBJ0001_cutting_board_3
+  - first:
+      213: -5732193170941100835
+    second: OBJ0001_cutting_board_4
+  - first:
+      213: 7746570699914574922
+    second: OBJ0001_cutting_board_5
+  - first:
+      213: -1260801725557744068
+    second: OBJ0001_cutting_board_6
+  - first:
+      213: 7758453223605951255
+    second: OBJ0001_cutting_board_7
+  - first:
+      213: -6147178025650722811
+    second: OBJ0001_cutting_board_8
+  - first:
+      213: 7779601224677490858
+    second: OBJ0001_cutting_board_9
+  - first:
+      213: 4710315786615592427
+    second: OBJ0001_cutting_board_10
+  - first:
+      213: 4610398811251043007
+    second: OBJ0001_cutting_board_11
+  - first:
+      213: -3653641575643073595
+    second: OBJ0001_cutting_board_12
+  - first:
+      213: -4626224360054015196
+    second: OBJ0001_cutting_board_13
+  - first:
+      213: 3324912700755991685
+    second: OBJ0001_cutting_board_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 917
+        width: 10
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f088c5c56a487390800000000000000
+      internalID: -7820418951958462217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1512
+        height: 1013
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a093f4ecb4c5660800000000000000
+      internalID: 7375853639190514223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 985
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26ce9a89fff1b660800000000000000
+      internalID: 7399977109984036398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_3
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 973
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01013fa32c24bd50800000000000000
+      internalID: 6752070273109917965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_4
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 982
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcb2267ea82370b0800000000000000
+      internalID: -5732193170941100835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_5
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 971
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c7bdb2209518b60800000000000000
+      internalID: 7746570699914574922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_6
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 990
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e5ee7b28bb08ee0800000000000000
+      internalID: -1260801725557744068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_7
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 991
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b548fc9109bab60800000000000000
+      internalID: 7758453223605951255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_8
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 975
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5086002a726d0baa0800000000000000
+      internalID: -6147178025650722811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 340
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa088138812b6fb60800000000000000
+      internalID: 7779601224677490858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_10
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 50
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5132960476e5140800000000000000
+      internalID: 4710315786615592427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_11
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 17
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba6089ba4d6bff30800000000000000
+      internalID: 4610398811251043007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_12
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 39
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c332334858ab4dc0800000000000000
+      internalID: -3653641575643073595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_13
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 23
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bb8bf84795ccfb0800000000000000
+      internalID: -4626224360054015196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OBJ0001_cutting_board_14
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 0
+        width: 41
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cdeb53c76742e20800000000000000
+      internalID: 3324912700755991685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OBJ0001_cutting_board_0: -7820418951958462217
+      OBJ0001_cutting_board_1: 7375853639190514223
+      OBJ0001_cutting_board_10: 4710315786615592427
+      OBJ0001_cutting_board_11: 4610398811251043007
+      OBJ0001_cutting_board_12: -3653641575643073595
+      OBJ0001_cutting_board_13: -4626224360054015196
+      OBJ0001_cutting_board_14: 3324912700755991685
+      OBJ0001_cutting_board_2: 7399977109984036398
+      OBJ0001_cutting_board_3: 6752070273109917965
+      OBJ0001_cutting_board_4: -5732193170941100835
+      OBJ0001_cutting_board_5: 7746570699914574922
+      OBJ0001_cutting_board_6: -1260801725557744068
+      OBJ0001_cutting_board_7: 7758453223605951255
+      OBJ0001_cutting_board_8: -6147178025650722811
+      OBJ0001_cutting_board_9: 7779601224677490858
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
