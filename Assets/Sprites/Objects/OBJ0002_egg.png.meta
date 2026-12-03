@@ -124,89 +124,66 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: OBJ0002_egg_0
+      name: OBJ0002_egg
       rect:
         serializedVersion: 2
-        x: 80
-        y: 18
-        width: 1197
-        height: 1177
+        x: 332
+        y: 175
+        width: 625
+        height: 865
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
-      physicsShape: []
-      tessellationDetail: -1
+      physicsShape:
+      - - {x: 237.5, y: -292.5}
+        - {x: 279.5, y: -211.5}
+        - {x: 303.5, y: -130.5}
+        - {x: 309.5, y: -81.5}
+        - {x: 310.5, y: -43.5}
+        - {x: 310.5, y: 29.5}
+        - {x: 298.5, y: 112.5}
+        - {x: 279.5, y: 176.5}
+        - {x: 260.5, y: 223.5}
+        - {x: 238.5, y: 265.5}
+        - {x: 214.5, y: 303.5}
+        - {x: 186.5, y: 338.5}
+        - {x: 134.5, y: 387.5}
+        - {x: 104.5, y: 406.5}
+        - {x: 46.5, y: 430.5}
+        - {x: -25.5, y: 430.5}
+        - {x: -60.5, y: 422.5}
+        - {x: -87.5, y: 413.5}
+        - {x: -155.5, y: 372.5}
+        - {x: -196.5, y: 332.5}
+        - {x: -244.5, y: 266.5}
+        - {x: -283.5, y: 173.5}
+        - {x: -300.5, y: 114.5}
+        - {x: -310.5, y: 33.5}
+        - {x: -310.5, y: -55.5}
+        - {x: -304.5, y: -112.5}
+        - {x: -297.5, y: -138.5}
+        - {x: -288.5, y: -179.5}
+        - {x: -267.5, y: -234.5}
+        - {x: -249.5, y: -269.5}
+        - {x: -218.5, y: -317.5}
+        - {x: -199.5, y: -338.5}
+        - {x: -157.5, y: -377.5}
+        - {x: -115.5, y: -403.5}
+        - {x: -70.5, y: -421.5}
+        - {x: -51.5, y: -425.5}
+        - {x: -41.5, y: -428.5}
+        - {x: -24.5, y: -430.5}
+        - {x: 19.5, y: -430.5}
+        - {x: 41.5, y: -429.5}
+        - {x: 97.5, y: -413.5}
+        - {x: 158.5, y: -375.5}
+        - {x: 177.5, y: -360.5}
+      tessellationDetail: 0.09
       bones: []
       spriteID: df611fa9fd2f314c0800000000000000
       internalID: -4317840575527053571
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: OBJ0002_egg_1
-      rect:
-        serializedVersion: 2
-        x: 892
-        y: 1125
-        width: 102
-        height: 79
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 669a172283c064fa0800000000000000
-      internalID: -5816948433466840730
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: OBJ0002_egg_2
-      rect:
-        serializedVersion: 2
-        x: 96
-        y: 683
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f7f64ce79270c320800000000000000
-      internalID: 2576184983685625848
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: OBJ0002_egg_3
-      rect:
-        serializedVersion: 2
-        x: 964
-        y: 266
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 18721319aa597ee00800000000000000
-      internalID: 1073991595964049281
       vertices: []
       indices: 
       edges: []
@@ -215,7 +192,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7532df6085d20054a9548800210eb628
     internalID: 0
     vertices: []
     indices: 
@@ -225,10 +202,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      OBJ0002_egg_0: -4317840575527053571
-      OBJ0002_egg_1: -5816948433466840730
-      OBJ0002_egg_2: 2576184983685625848
-      OBJ0002_egg_3: 1073991595964049281
+      OBJ0002_egg: -4317840575527053571
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
