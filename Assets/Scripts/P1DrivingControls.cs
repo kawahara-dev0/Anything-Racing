@@ -11,8 +11,11 @@ public sealed class P1DrivingControls : MonoBehaviour
     [SerializeField] private Rigidbody2D body;
     [SerializeField] private HingeJoint2D[] wheels;
     [SerializeField, Min(0f)] private float bodyTorque = 24f;
+    [SerializeField, Min(0f), Tooltip("Angular speed targeted by input in degrees per second. Zero leaves input torque uncapped.")]
+    private float maxInputAngularSpeed;
     [SerializeField] private Camera followCamera;
     [SerializeField] private Text controlsLabel;
+    [SerializeField] private Text motorStatusLabel;
     [SerializeField] private Text[] wheelNumbers;
 
     private P1BasicDrive drive;
@@ -29,6 +32,15 @@ public sealed class P1DrivingControls : MonoBehaviour
     {
         drive.MachineReset -= UpdateLabel;
         rotationDirection = 0;
+        if (motorStatusLabel != null)
+        {
+            controlsLabel.enabled = false;
+            motorStatusLabel.enabled = false;
+        }
+        foreach (Text number in wheelNumbers)
+        {
+            number.enabled = false;
+        }
     }
 
     private void Update()
@@ -55,9 +67,21 @@ public sealed class P1DrivingControls : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (rotationDirection != 0)
+        if (rotationDirection == 0)
         {
-            body.AddTorque(rotationDirection * bodyTorque, ForceMode2D.Force);
+            return;
+        }
+
+        float torque = bodyTorque;
+        if (maxInputAngularSpeed > 0f)
+        {
+            float speedGap = Mathf.Max(0f, maxInputAngularSpeed - rotationDirection * body.angularVelocity);
+            torque = Mathf.Min(torque, speedGap * Mathf.Deg2Rad * body.inertia / Time.fixedDeltaTime);
+        }
+
+        if (torque > 0f)
+        {
+            body.AddTorque(rotationDirection * torque, ForceMode2D.Force);
         }
     }
 
@@ -76,7 +100,7 @@ public sealed class P1DrivingControls : MonoBehaviour
 
     private void UpdateLabel()
     {
-        string status = "1 - 4   Wheel motors";
+        string status = "";
         for (int i = 0; i < wheels.Length; i++)
         {
             HingeJoint2D wheel = wheels[i];
@@ -85,11 +109,25 @@ public sealed class P1DrivingControls : MonoBehaviour
             number.enabled = active;
             if (active)
             {
-                status += $"    {i + 1} {(wheel.useMotor ? "ON" : "OFF")}";
+                if (status.Length > 0)
+                {
+                    status += "   ";
+                }
+                status += $"{i + 1} {(wheel.useMotor ? "ON" : "OFF")}";
                 number.color = wheel.useMotor ? Color.white : new Color(1f, 0.72f, 0.30f);
             }
         }
 
-        controlsLabel.text = status + "\n← / →   Rotate body";
+        if (motorStatusLabel != null)
+        {
+            controlsLabel.enabled = true;
+            motorStatusLabel.enabled = true;
+            controlsLabel.text = $"1–{wheels.Length}   Toggle tire motors\n← / →   Rotate body";
+            motorStatusLabel.text = status;
+        }
+        else
+        {
+            controlsLabel.text = $"1 - {wheels.Length}   Wheel motors    {status}\n← / →   Rotate body";
+        }
     }
 }

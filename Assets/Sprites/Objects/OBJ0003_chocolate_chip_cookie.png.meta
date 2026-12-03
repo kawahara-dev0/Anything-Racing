@@ -1,0 +1,291 @@
+fileFormatVersion: 2
+guid: f54228e6f3639c943ad454fd15310d8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6658381746049772596
+    second: OBJ0003_chocolate_chip_cookie_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OBJ0003_chocolate_chip_cookie
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 71
+        width: 2152
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 483, y: -622}
+        - {x: 550, y: -589}
+        - {x: 600, y: -568}
+        - {x: 679, y: -533}
+        - {x: 741, y: -488}
+        - {x: 783, y: -461}
+        - {x: 801, y: -445}
+        - {x: 835, y: -410}
+        - {x: 857, y: -383}
+        - {x: 872, y: -361}
+        - {x: 909, y: -318}
+        - {x: 971, y: -236}
+        - {x: 996, y: -183}
+        - {x: 1033, y: -114}
+        - {x: 1038, y: -102}
+        - {x: 1042, y: -67}
+        - {x: 1041, y: -55}
+        - {x: 1038, y: -36}
+        - {x: 1035, y: -20}
+        - {x: 1058, y: -6}
+        - {x: 1066, y: 13}
+        - {x: 1074, y: 44}
+        - {x: 1074, y: 71}
+        - {x: 1071, y: 119}
+        - {x: 1057, y: 182}
+        - {x: 1034, y: 236}
+        - {x: 1011, y: 284}
+        - {x: 984, y: 319}
+        - {x: 902, y: 426}
+        - {x: 899, y: 442}
+        - {x: 861, y: 500}
+        - {x: 842, y: 512}
+        - {x: 807, y: 523}
+        - {x: 774, y: 518}
+        - {x: 755, y: 521}
+        - {x: 688, y: 550}
+        - {x: 655, y: 567}
+        - {x: 603, y: 594}
+        - {x: 580, y: 604}
+        - {x: 521, y: 616}
+        - {x: 502, y: 624}
+        - {x: 482, y: 627}
+        - {x: 451, y: 636}
+        - {x: 400, y: 643}
+        - {x: 388, y: 648}
+        - {x: 361, y: 652}
+        - {x: 284, y: 661}
+        - {x: 272, y: 660}
+        - {x: 216, y: 668}
+        - {x: 131, y: 671}
+        - {x: 98, y: 671}
+        - {x: 77, y: 673}
+        - {x: 46, y: 673}
+        - {x: 29, y: 670}
+        - {x: -3, y: 671}
+        - {x: -74, y: 665}
+        - {x: -125, y: 664}
+        - {x: -206, y: 654}
+        - {x: -283, y: 634}
+        - {x: -376, y: 621}
+        - {x: -439, y: 603}
+        - {x: -485, y: 586}
+        - {x: -554, y: 562}
+        - {x: -594, y: 545}
+        - {x: -639, y: 518}
+        - {x: -672, y: 501}
+        - {x: -679, y: 514}
+        - {x: -701, y: 517}
+        - {x: -759, y: 499}
+        - {x: -803, y: 480}
+        - {x: -818, y: 460}
+        - {x: -825, y: 446}
+        - {x: -821, y: 413}
+        - {x: -862, y: 401}
+        - {x: -873, y: 392}
+        - {x: -904, y: 354}
+        - {x: -924, y: 340}
+        - {x: -940, y: 328}
+        - {x: -964, y: 304}
+        - {x: -999, y: 258}
+        - {x: -1031, y: 206}
+        - {x: -1045, y: 180}
+        - {x: -1058, y: 149}
+        - {x: -1068, y: 113}
+        - {x: -1074, y: 52}
+        - {x: -1074, y: -28}
+        - {x: -1067, y: -112}
+        - {x: -1064, y: -143}
+        - {x: -1053, y: -210}
+        - {x: -1047, y: -225}
+        - {x: -1047, y: -261}
+        - {x: -1040, y: -284}
+        - {x: -1029, y: -305}
+        - {x: -1029, y: -327}
+        - {x: -989, y: -376}
+        - {x: -956, y: -410}
+        - {x: -929, y: -441}
+        - {x: -918, y: -440}
+        - {x: -877, y: -470}
+        - {x: -859, y: -471}
+        - {x: -839, y: -485}
+        - {x: -767, y: -523}
+        - {x: -731, y: -544}
+        - {x: -654, y: -579}
+        - {x: -600, y: -599}
+        - {x: -551, y: -611}
+        - {x: -513, y: -625}
+        - {x: -482, y: -631}
+        - {x: -445, y: -635}
+        - {x: -417, y: -644}
+        - {x: -334, y: -653}
+        - {x: -309, y: -661}
+        - {x: -281, y: -663}
+        - {x: -205, y: -665}
+        - {x: -163, y: -659}
+        - {x: -140, y: -659}
+        - {x: -109, y: -654}
+        - {x: -81, y: -639}
+        - {x: -72, y: -639}
+        - {x: -59, y: -654}
+        - {x: -34, y: -665}
+        - {x: -8, y: -662}
+        - {x: 8, y: -654}
+        - {x: 24, y: -639}
+        - {x: 38, y: -639}
+        - {x: 132, y: -654}
+        - {x: 150, y: -663}
+        - {x: 189, y: -669}
+        - {x: 244, y: -673}
+        - {x: 297, y: -673}
+        - {x: 362, y: -651}
+        - {x: 425, y: -639}
+        - {x: 455, y: -640}
+      tessellationDetail: 0.1
+      bones: []
+      spriteID: 43ced30abe2576c50800000000000000
+      internalID: 6658381746049772596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 852cb9401b2d6464fa0aa51e329455d7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OBJ0003_chocolate_chip_cookie: 6658381746049772596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

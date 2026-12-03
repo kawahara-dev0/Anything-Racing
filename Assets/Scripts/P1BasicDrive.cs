@@ -6,11 +6,16 @@ public sealed class P1BasicDrive : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D body;
     [SerializeField] private Transform followCamera;
+    [SerializeField] private Vector2 drivingCameraOffset;
+    [SerializeField] private bool followHeight;
 
     private (Rigidbody2D Body, Vector2 Position, float Rotation)[] startingPoses;
     private Vector3 startingCameraPosition;
     private float startingBodyX;
+    private float startingBodyY;
     private float resetHeightOffset;
+
+    public bool HandleRetryInput { get; set; } = true;
 
     public event Action MachineReset;
 
@@ -23,6 +28,7 @@ public sealed class P1BasicDrive : MonoBehaviour
 
     public void CaptureResetPoses()
     {
+        startingBodyY = body.position.y;
         Rigidbody2D[] bodies = GetComponentsInChildren<Rigidbody2D>();
         startingPoses = new (Rigidbody2D, Vector2, float)[bodies.Length];
         for (int i = 0; i < bodies.Length; i++)
@@ -34,7 +40,7 @@ public sealed class P1BasicDrive : MonoBehaviour
 
     private void Update()
     {
-        if (Keyboard.current?.rKey.wasPressedThisFrame == true)
+        if (HandleRetryInput && Keyboard.current?.rKey.wasPressedThisFrame == true)
         {
             ResetMachine();
         }
@@ -42,8 +48,12 @@ public sealed class P1BasicDrive : MonoBehaviour
 
     private void LateUpdate()
     {
-        Vector3 cameraPosition = startingCameraPosition;
+        Vector3 cameraPosition = startingCameraPosition + (Vector3)drivingCameraOffset;
         cameraPosition.x += body.transform.position.x - startingBodyX;
+        if (followHeight)
+        {
+            cameraPosition.y += Mathf.Max(0f, body.position.y - startingBodyY);
+        }
         followCamera.position = cameraPosition;
     }
 

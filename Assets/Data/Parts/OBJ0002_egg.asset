@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88218bcd23fe1ea4983ac33e77db6742, type: 3}
+  m_Name: OBJ0002_egg
+  m_EditorClassIdentifier: Assembly-CSharp::PartDefinition
+  objectId: OBJ0002
+  displayName: Egg
+  sprite: {fileID: -4317840575527053571, guid: 859dccf25f7998d45836ba28d2d5f629, type: 3}
+  baseLongestSide: 0.6
+  body:
+    mass: 1.9
+    physicsMaterial: {fileID: 6200000, guid: 22d234c2bc57b9b41be9337b61dcf642, type: 2}
+    normalizedPivot: {x: 0.5, y: 0.5}
+    spriteAngle: -90
+  tire:
+    mass: 0.55
+    physicsMaterial: {fileID: 6200000, guid: 22d234c2bc57b9b41be9337b61dcf642, type: 2}
+    normalizedPivot: {x: 0.5, y: 0.5}
+    spriteAngle: 0
